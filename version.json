@@ -1,5 +1,5 @@
 {
-    "Version":  "1.6.9.0",
-    "DownloadUrl":  "https://github.com/shelbywalkyo/bim-helper/releases/download/v1.6.9.0/bim-helper.zip",
-    "ReleaseNotes":  "• ИИ-агент: доступ к модели для Claude и Codex.\n• Правки агента — с подтверждением и откатом.\n• Настройки bim-helper: раздел «ИИ-агент»."
+    "Version":  "1.6.10.0",
+    "DownloadUrl":  "https://github.com/shelbywalkyo/bim-helper/releases/download/v1.6.10.0/bim-helper.zip",
+    "ReleaseNotes":  "• Окно подтверждения ИИ-агента не блокирует Revit.\n• Окно подтверждения — в левом верхнем углу.\n• Рецепты агента уходят в общую библиотеку."
 }
