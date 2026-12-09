@@ -1,5 +1,5 @@
 {
-    "Version":  "1.6.10.0",
-    "DownloadUrl":  "https://github.com/shelbywalkyo/bim-helper/releases/download/v1.6.10.0/bim-helper.zip",
-    "ReleaseNotes":  "• Окно подтверждения ИИ-агента не блокирует Revit.\n• Окно подтверждения — в левом верхнем углу.\n• ИИ-агент по умолчанию выключен: Настройки → «ИИ-агент»."
+    "Version":  "1.6.11.0",
+    "DownloadUrl":  "https://github.com/shelbywalkyo/bim-helper/releases/download/v1.6.11.0/bim-helper.zip",
+    "ReleaseNotes":  "• Рецепты ИИ-агента сохраняются целиком: со вспомогательными классами и методами скрипта."
 }
