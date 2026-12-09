@@ -1,5 +1,5 @@
 {
-    "Version":  "1.6.8.0",
-    "DownloadUrl":  "https://github.com/shelbywalkyo/bim-helper/releases/download/v1.6.8.0/bim-helper.zip",
-    "ReleaseNotes":  "• Новый инструмент «Тёплый пол» на панели ИОС.\n• Перенос параметров: три кнопки, есть «во вложенные».\n• Кнопки больше не сереют после скриптов pyRevit."
+    "Version":  "1.6.9.0",
+    "DownloadUrl":  "https://github.com/shelbywalkyo/bim-helper/releases/download/v1.6.9.0/bim-helper.zip",
+    "ReleaseNotes":  "• ИИ-агент: доступ к модели для Claude и Codex.\n• Правки агента — с подтверждением и откатом.\n• Настройки bim-helper: раздел «ИИ-агент»."
 }
